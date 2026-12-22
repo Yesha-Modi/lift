@@ -1,0 +1,33 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# ---------- Data: never commit data ----------
+data/
+*.csv
+*.csv.gz
+*.parquet
+
+# ---------- Secrets ----------
+.env
+*.pem
+.databrickscfg
+
+# ---------- dbt ----------
+dbt/**/target/
+dbt/**/dbt_packages/
+dbt/**/logs/
+profiles.yml
+
+# ---------- AWS build artifacts ----------
+*.zip
+.aws-sam/
+
+# ---------- macOS ----------
+.DS_Store
+
+# ---------- Private notes (stay off GitHub) ----------
+private/
