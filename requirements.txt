@@ -1,0 +1,17 @@
+# ---- core data & stats ----
+numpy
+pandas
+scipy
+statsmodels
+scikit-learn
+pyarrow
+matplotlib
+
+# ---- platform tooling ----
+dbt-databricks
+databricks-sdk
+boto3
+
+# ---- dev ----
+pytest
+ipykernel
